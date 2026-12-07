@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/typography.css";
+@import "./styles/animations.css";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    background-color: var(--ws-bg-canvas);
+    color: var(--ws-ink-primary);
+    font-family: var(--font-body);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    color: var(--ws-ink-primary);
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+
+  button,
+  a {
+    font-family: var(--font-ui);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--ws-deep-pine);
+    outline-offset: 2px;
+  }
+}
+

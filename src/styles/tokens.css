@@ -1,0 +1,47 @@
+:root {
+  /* WORLDSEED Core Earthy Palette */
+  --ws-meadow-green: #2e8b57;
+  --ws-lichen-olive: #8f9779;
+  --ws-deep-pine: #01411c;
+  --ws-sunburst-pollen: #e1de33;
+  --ws-terracotta-amber: #eaab6f;
+  --ws-cedar-bark: #7f5933;
+  --ws-umber-earth: #704214;
+  --ws-sunlit-sand: #f7d9bc;
+  --ws-stone-linen: #e2dfd2;
+  --ws-obsidian-ink: #030001;
+  --ws-parchment: #f5f2e9;
+  --ws-sage-mist: #c8d5b9;
+  --ws-slate-moss: #52796f;
+  --ws-clay-coral: #d9795b;
+  --ws-tidewater-sky: #a9c7d8;
+
+  /* Semantic Surface, Ink, Border & Accent Roles (60-30-10) */
+  --ws-bg-canvas: var(--ws-parchment);
+  --ws-bg-surface: #faf8f2;
+  --ws-bg-elevated: #ffffff;
+  --ws-bg-muted: var(--ws-stone-linen);
+  --ws-bg-meadow-tint: rgba(200, 213, 185, 0.35);
+  --ws-bg-sand-tint: rgba(247, 217, 188, 0.38);
+
+  --ws-ink-primary: var(--ws-obsidian-ink);
+  --ws-ink-secondary: #3b352c;
+  --ws-ink-muted: #5e574c;
+  --ws-ink-forest: var(--ws-deep-pine);
+  --ws-ink-earth: var(--ws-umber-earth);
+  --ws-ink-on-dark: var(--ws-parchment);
+
+  --ws-border-hairline: rgba(112, 66, 20, 0.14);
+  --ws-border-strong: rgba(1, 65, 28, 0.24);
+
+  /* Single-level warm organic elevation */
+  --ws-shadow-card: 0 2px 10px rgba(3, 0, 1, 0.04), 0 1px 2px rgba(112, 66, 20, 0.06);
+
+  /* Consistent organic radius scale */
+  --ws-radius-sm: 8px;
+  --ws-radius-md: 14px;
+  --ws-radius-lg: 20px;
+
+  /* Transition timing */
+  --ws-ease-organic: cubic-bezier(0.16, 1, 0.3, 1);
+}

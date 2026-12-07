@@ -1,0 +1,61 @@
+import type { NavItem, NeighborIsland } from '../types';
+
+export const SEED_NEIGHBORS: NeighborIsland[] = [
+  {
+    id: 'neighbor-oakhaven',
+    name: 'Oakhaven Reach',
+    stewardHandle: 'u/mosskeeper',
+    biomeId: 'verdant',
+    era: 'Commons',
+    dayCount: 14,
+    population: 28,
+    relation: 'Allied',
+    specialty: 'Heritage Orchard Seeds',
+    motto: 'Plant two saplings for every beam cut.',
+  },
+  {
+    id: 'neighbor-bramble',
+    name: 'Bramble Mesa',
+    stewardHandle: 'u/tidereader',
+    biomeId: 'arid',
+    era: 'Hamlet',
+    dayCount: 9,
+    population: 16,
+    relation: 'Curious',
+    specialty: 'Warm Sandstone Kilns',
+    motto: 'Follow the morning gull to calm water.',
+  },
+  {
+    id: 'neighbor-alder',
+    name: 'Alder Frostpeak',
+    stewardHandle: 'u/stonecarver',
+    biomeId: 'frost',
+    era: 'Harbor',
+    dayCount: 22,
+    population: 41,
+    relation: 'Allied',
+    specialty: 'Lantern Timbercraft',
+    motto: 'Quiet roots hold the steepest ridge.',
+  },
+  {
+    id: 'neighbor-saffron',
+    name: 'Saffron Atoll',
+    stewardHandle: 'u/reedweaver',
+    biomeId: 'verdant',
+    era: 'Sprout',
+    dayCount: 4,
+    population: 9,
+    relation: 'Distant',
+    specialty: 'Floating Reed Gardens',
+    motto: 'Every tide leaves a gift on the sandbar.',
+  },
+];
+
+export const PRIMARY_NAV_ITEMS: NavItem[] = [
+  { path: '/home', label: 'Civilization Home', shortLabel: 'Home', screenNumber: 1 },
+  { path: '/island', label: 'My Island', shortLabel: 'Island', screenNumber: 2 },
+  { path: '/actions', label: 'Actions & Build', shortLabel: 'Build', screenNumber: 3 },
+  { path: '/leader', label: 'Leader', shortLabel: 'Leader', screenNumber: 4 },
+  { path: '/report', label: 'World Report', shortLabel: 'Report', screenNumber: 5 },
+  { path: '/universe', label: 'Shared Universe', shortLabel: 'Universe', screenNumber: 6 },
+];

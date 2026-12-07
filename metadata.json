@@ -1,0 +1,6 @@
+{
+  "name": "WORLDSEED",
+  "description": "An illustrated, organic civilization-building game for Reddit Devvit Web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

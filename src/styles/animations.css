@@ -1,0 +1,357 @@
+@keyframes ws-float-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes ws-sway-gentle {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes ws-rope-sway {
+  0%,
+  100% {
+    transform: rotate(-1.1deg);
+  }
+  50% {
+    transform: rotate(1.1deg);
+  }
+}
+
+@keyframes ws-rope-glint {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0.15;
+  }
+  45% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(180%);
+    opacity: 0.15;
+  }
+}
+
+@keyframes ws-rope-flicker {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.16);
+  }
+}
+
+@keyframes ws-drift-cloud {
+  0%,
+  100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes ws-curtain-sweep {
+  0% {
+    opacity: 0.72;
+    transform: translateY(-12%);
+  }
+  45% {
+    opacity: 0.82;
+    transform: translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10%);
+  }
+}
+
+@keyframes ws-toast-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ws-action-walk {
+  0%,
+  100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+}
+
+@keyframes ws-action-sail {
+  0% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(26px);
+  }
+  100% {
+    transform: translateX(-6px);
+  }
+}
+
+@keyframes ws-atlas-waves {
+  0%,
+  100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+@keyframes ws-coastal-foam {
+  0%,
+  100% {
+    opacity: 0.92;
+  }
+  50% {
+    opacity: 0.65;
+  }
+}
+
+@keyframes ws-discovery-halo {
+  0%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.92;
+  }
+  50% {
+    stroke-dashoffset: 18;
+    opacity: 0.55;
+  }
+}
+
+@keyframes ws-modal-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ws-smoke-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(2px) scale(0.85);
+  }
+  35% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px) translateX(4px) scale(1.25);
+  }
+}
+
+@keyframes ws-water-shimmer {
+  0% {
+    stroke-dashoffset: 0;
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    stroke-dashoffset: -24;
+    opacity: 0.55;
+  }
+}
+
+@keyframes ws-seed-sparkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.ws-animate-float {
+  animation: ws-float-slow 5.5s ease-in-out infinite;
+}
+
+.ws-animate-sway {
+  transform-origin: bottom center;
+  animation: ws-sway-gentle 4.8s ease-in-out infinite;
+}
+
+.ws-rope-sway {
+  transform-origin: top center;
+  animation: ws-rope-sway 5.2s ease-in-out infinite;
+}
+
+.ws-rope-flicker {
+  animation: ws-rope-flicker 1.2s ease-in-out infinite;
+}
+
+.ws-rope-glint {
+  animation: ws-rope-glint 1.35s ease-in-out infinite;
+}
+
+.ws-animate-drift {
+  animation: ws-drift-cloud 8s ease-in-out infinite;
+}
+
+.ws-curtain-sweep {
+  animation: ws-curtain-sweep 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.ws-toast-enter {
+  animation: ws-toast-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.ws-modal-enter {
+  animation: ws-modal-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.ws-action-walk {
+  animation: ws-action-walk 1.7s ease-in-out infinite;
+}
+
+.ws-action-sail {
+  animation: ws-action-sail 2.4s ease-in-out infinite;
+}
+
+.ws-atlas-waves {
+  animation: ws-atlas-waves 7s ease-in-out infinite;
+}
+
+.ws-coastal-foam {
+  animation: ws-coastal-foam 4.6s ease-in-out infinite;
+}
+
+.ws-discovery-halo {
+  animation: ws-discovery-halo 3.2s linear infinite;
+}
+
+.ws-smoke-rise {
+  animation: ws-smoke-rise 4.4s ease-out infinite;
+}
+
+.ws-water-shimmer {
+  animation: ws-water-shimmer 3.2s linear infinite;
+}
+
+.ws-seed-sparkle {
+  animation: ws-seed-sparkle 2.4s ease-in-out infinite;
+}
+
+@keyframes ws-aura-orbit {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ws-aura-orbit-reverse {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes ws-aura-enter {
+  0% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ws-checkmark-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.5);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ws-aura-orbit {
+  transform-origin: center;
+  animation: ws-aura-orbit 12s linear infinite;
+}
+
+.ws-aura-orbit-reverse {
+  transform-origin: center;
+  animation: ws-aura-orbit-reverse 16s linear infinite;
+}
+
+.ws-aura-enter {
+  animation: ws-aura-enter 520ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ws-checkmark-pop {
+  animation: ws-checkmark-pop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-animate-float,
+  .ws-animate-sway,
+  .ws-rope-sway,
+  .ws-rope-flicker,
+  .ws-rope-glint,
+  .ws-animate-drift,
+  .ws-curtain-sweep,
+  .ws-toast-enter,
+  .ws-modal-enter,
+  .ws-action-walk,
+  .ws-action-sail,
+  .ws-atlas-waves,
+  .ws-coastal-foam,
+  .ws-discovery-halo,
+  .ws-smoke-rise,
+  .ws-water-shimmer,
+  .ws-seed-sparkle,
+  .ws-aura-orbit,
+  .ws-aura-orbit-reverse,
+  .ws-aura-enter,
+  .ws-checkmark-pop {
+    animation: none;
+  }
+}
+
